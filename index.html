@@ -895,7 +895,7 @@ function m2(){
       else if(k==='dabi'&&cl<30){al.unshift(li('g','Dabigatrán con ClCr < 30 ml/min: está contraindicado y la figura 2 no lo cubre. Individualiza con hematología.'));plan=null}
       else{
         if(k!=='dabi'){plan.last=cl>30?(hi?-3:-2):(hi?-4:-3);if(cl===30)al.push(li('i','ClCr de 30 justo en el límite: se aplica la fila de < 30.'));if(cl<15)al.push(li('g','ClCr < 15 ml/min: este ACOD no está recomendado.'))}
-        else plan.last=cl>=80?(hi?-3:-2):cl>=50?(hi?-4:-3):(hi?-5:-4);
+        else{plan.last=cl>80?(hi?-3:-2):cl>=50?(hi?-4:-3):(hi?-5:-4);if(cl===80)al.push(li('i','ClCr de 80 justo en el límite: se aplica la fila de 50-79.'))}
         if(cat===3||nohem){plan.restart=2;plan.restartTo=3}else plan.restart=1;
       }
     }else{
@@ -959,6 +959,7 @@ function m2(){
       if(avk)al.push(li('i','<b>Hoja de Valme:</b> 3 días sin Sintrom y 4 sin Aldocumar, HBPM profiláctica (enoxaparina 20-40 mg/día) a todos y mantenida 3-4 días tras reiniciar. Se sigue el consenso (decisión 3).'));
       if(avk&&!plan.min)al.push(li('i','Con INR > 1,5 justo antes, no se recomienda vitamina K en cirugía programada; < 1,5 es aceptable en algunos procedimientos.'));
       if(!avk&&hiTE)al.push(li('i','Con ACOD no se hace puente aunque el riesgo trombótico sea alto.'));
+      if(hiTE&&!plan.min)al.push(li('m','Riesgo tromboembólico alto: si es posible, valorar diferir la intervención (consenso 2025).'));
     }
   }
   $('r2lab').textContent=lab;$('r2big').textContent=big;
