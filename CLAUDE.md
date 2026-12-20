@@ -1,5 +1,10 @@
 # CLAUDE.md
 
+> **Web retirada el 20 de diciembre de 2026, por decisión de Yer.** Este repositorio ya no sirve la
+> herramienta: solo una página de aviso y un service worker que borra la copia sin conexión de quien
+> la tuviera instalada. **No vuelvas a publicar aquí la herramienta.** La versión vigente es el
+> artefacto privado «Anticoagulación en AP» y no debe salir a una web abierta.
+
 ## Panel «Mis apps» (control de versiones de Yer)
 
 Esta app (Anticoagulación) está en el panel «Mis apps» de Yer: artefacto `3cbb166a-8d53-4ca1-a65f-2886a31f8b9c` (https://claude.ai/artifact/8VxeJxfbkoZyqXNfKGPCo5).
